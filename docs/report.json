@@ -4,11 +4,11 @@
     "visited_urls": 187,
     "fetched_files": 187,
     "groups_seen": 924,
-    "layers_seen": 14034,
+    "layers_seen": 14036,
     "tiles_included": 1877,
-    "layers_excluded": 12157,
+    "layers_excluded": 12159,
     "excluded_by_reason": {
-      "unsupported_extension": 1365,
+      "unsupported_extension": 1367,
       "sar_observation_snapshot": 10583,
       "duplicate_url_reference": 192,
       "aircraft_sar_observation_snapshot": 17
@@ -746,7 +746,7 @@
     },
     {
       "url": "https://maps.gsi.go.jp/layers_txt/layers7.txt",
-      "bytes": 338561
+      "bytes": 339975
     },
     {
       "url": "https://maps.gsi.go.jp/layers_txt/layers_kasaneruhazardmap.txt",
@@ -174739,6 +174739,20 @@
       ]
     },
     {
+      "id": "toz202611",
+      "title": "11月更新",
+      "url": "https://maps.gsi.go.jp/xyz/toz202611/{z}/{x}/{y}.geojson",
+      "reason": "unsupported_extension",
+      "extension": ".geojson",
+      "source_url": "https://maps.gsi.go.jp/layers_txt/layers7.txt",
+      "path": [
+        "その他",
+        "地図の更新情報や提供地域",
+        "電子国土基本図の更新情報",
+        "2026年登山道更新情報"
+      ]
+    },
+    {
       "id": "toz202610",
       "title": "10月更新",
       "url": "https://maps.gsi.go.jp/xyz/toz202610/{z}/{x}/{y}.geojson",
@@ -180547,6 +180561,18 @@
       "id": "denshichikeizu50000",
       "title": "電子地形図50000の更新情報",
       "url": "https://maps.gsi.go.jp/xyz/denshichikeizu50000/{z}/{x}/{y}.geojson",
+      "reason": "unsupported_extension",
+      "extension": ".geojson",
+      "source_url": "https://maps.gsi.go.jp/layers_txt/layers7.txt",
+      "path": [
+        "その他",
+        "地図の更新情報や提供地域"
+      ]
+    },
+    {
+      "id": "denshichikeizu200000",
+      "title": "電子地形図20万等の更新情報",
+      "url": "https://maps.gsi.go.jp/xyz/denshichikeizu200000/{z}/{x}/{y}.geojson",
       "reason": "unsupported_extension",
       "extension": ".geojson",
       "source_url": "https://maps.gsi.go.jp/layers_txt/layers7.txt",
