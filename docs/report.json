@@ -4,18 +4,18 @@
     "visited_urls": 187,
     "fetched_files": 187,
     "groups_seen": 924,
-    "layers_seen": 14036,
+    "layers_seen": 14033,
     "tiles_included": 1877,
-    "layers_excluded": 12159,
+    "layers_excluded": 12156,
     "excluded_by_reason": {
       "unsupported_extension": 1367,
       "sar_observation_snapshot": 10583,
-      "duplicate_url_reference": 192,
+      "duplicate_url_reference": 189,
       "aircraft_sar_observation_snapshot": 17
     },
-    "warnings": 59,
+    "warnings": 61,
     "attribution_defaults": 1050,
-    "legend_image_urls_found": 971,
+    "legend_image_urls_found": 973,
     "legend_pdf_urls_found": 124,
     "failures": 0
   },
@@ -62,11 +62,11 @@
     },
     {
       "url": "https://maps.gsi.go.jp/layers_txt/layers3.txt",
-      "bytes": 210286
+      "bytes": 202262
     },
     {
       "url": "https://maps.gsi.go.jp/layers_txt/layers_vdpf.txt",
-      "bytes": 129187
+      "bytes": 139628
     },
     {
       "url": "https://maps.gsi.go.jp/layers_txt/layers_tochibunrui.txt",
@@ -518,7 +518,7 @@
     },
     {
       "url": "https://maps.gsi.go.jp/layers_txt/layers5.txt",
-      "bytes": 50011
+      "bytes": 49981
     },
     {
       "url": "https://maps.gsi.go.jp/layers_txt/layers6.txt",
@@ -1723,6 +1723,18 @@
       ]
     },
     {
+      "id": "vbmd_spec",
+      "title": "諸元情報",
+      "url": "https://maps.gsi.go.jp/xyz/vbmd_spec/{z}/{x}/{y}.geojson",
+      "reason": "unsupported_extension",
+      "extension": ".geojson",
+      "source_url": "https://maps.gsi.go.jp/layers_txt/layers3.txt",
+      "path": [
+        "土地の成り立ち・土地利用",
+        "火山基本図"
+      ]
+    },
+    {
       "id": "vdpf_ats",
       "title": "アトサヌプリ",
       "url": "https://maps.gsi.go.jp/xyz/vdpf_ats/{z}/{x}/{y}.geojson",
@@ -2383,18 +2395,6 @@
         "土地の成り立ち・土地利用",
         "火山基本図",
         "火山防災関連施設"
-      ]
-    },
-    {
-      "id": "vbmd_spec",
-      "title": "諸元情報",
-      "url": "https://maps.gsi.go.jp/xyz/vbmd_spec/{z}/{x}/{y}.geojson",
-      "reason": "unsupported_extension",
-      "extension": ".geojson",
-      "source_url": "https://maps.gsi.go.jp/layers_txt/layers3.txt",
-      "path": [
-        "土地の成り立ち・土地利用",
-        "火山基本図"
       ]
     },
     {
@@ -164952,20 +164952,6 @@
       ]
     },
     {
-      "id": "vbm",
-      "title": "火山基本図",
-      "url": "https://maps.gsi.go.jp/xyz/vbm/{z}/{x}/{y}.png",
-      "reason": "duplicate_url_reference",
-      "extension": ".png",
-      "source_url": "https://maps.gsi.go.jp/layers_txt/layers6.txt",
-      "path": [
-        "近年の災害",
-        "火山",
-        "樽前山",
-        "火山基本図・火山基本図データ"
-      ]
-    },
-    {
       "id": "vlcd",
       "title": "火山土地条件図",
       "url": "https://maps.gsi.go.jp/xyz/vlcd/{z}/{x}/{y}.png",
@@ -165038,34 +165024,6 @@
       "id": "vbmd_bm",
       "title": "火山基本図データ（基図）",
       "url": "https://maps.gsi.go.jp/xyz/vbmd_bm/{z}/{x}/{y}.png",
-      "reason": "duplicate_url_reference",
-      "extension": ".png",
-      "source_url": "https://maps.gsi.go.jp/layers_txt/layers6.txt",
-      "path": [
-        "近年の災害",
-        "火山",
-        "吾妻山",
-        "火山基本図・火山基本図データ"
-      ]
-    },
-    {
-      "id": "vbmd_colorrel",
-      "title": "火山基本図データ（陰影段彩図）",
-      "url": "https://maps.gsi.go.jp/xyz/vbmd_colorrel/{z}/{x}/{y}.png",
-      "reason": "duplicate_url_reference",
-      "extension": ".png",
-      "source_url": "https://maps.gsi.go.jp/layers_txt/layers6.txt",
-      "path": [
-        "近年の災害",
-        "火山",
-        "吾妻山",
-        "火山基本図・火山基本図データ"
-      ]
-    },
-    {
-      "id": "vbmd_pm",
-      "title": "火山基本図データ（写真地図）",
-      "url": "https://maps.gsi.go.jp/xyz/vbmd_pm/{z}/{x}/{y}.png",
       "reason": "duplicate_url_reference",
       "extension": ".png",
       "source_url": "https://maps.gsi.go.jp/layers_txt/layers6.txt",
@@ -181173,6 +181131,18 @@
       "id": "201807h3007gouu_hijikawa_dansaizu",
       "url": "https://maps.gsi.go.jp/legend/201807H3007gouu_dansaizu.png",
       "action": "no_legendUrl_image_available_scraped_first_img_tag_from_html"
+    },
+    {
+      "type": "legend_image_extracted_from_html_link",
+      "id": "vbm",
+      "url": "https://maps.gsi.go.jp/legend/l_vbm_tarumae.jpg",
+      "action": "no_legendUrl_or_img_available_used_legend_anchor_href_from_html"
+    },
+    {
+      "type": "legend_image_extracted_from_html_link",
+      "id": "vbmd_colorrel",
+      "url": "https://maps.gsi.go.jp/legend/l_vbmd_relief_azuma.jpg",
+      "action": "no_legendUrl_or_img_available_used_legend_anchor_href_from_html"
     },
     {
       "type": "legend_image_extracted_from_html",

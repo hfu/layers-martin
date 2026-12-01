@@ -5,17 +5,19 @@
     "https://maps.gsi.go.jp/xyz/vbmd_pm/{z}/{x}/{y}.png"
   ],
   "scheme": "xyz",
-  "description": "<div class=\"gsi_layerinfo_title\">火山基本図データ（写真地図）　<a target=\"_blank\" href=\"https://www.gsi.go.jp/bousaichiri/volcano-maps.html\">解説</a>　<a href=\"https://www.gsi.go.jp/bousaichiri/volcano-maps-vbm-data-list.html\" target=\"_blank\">ダウンロード</a></div><div class=\"gsi_layerinfo_kaisetsu\">凡例は火山基本図データ（基図）でご確認ください。</div><div class=\"gsi_layerinfo_copy\">(c)国土地理院</div>",
-  "minzoom": 5,
+  "description": "<div class=\"gsi_layerinfo_title\">火山基本図データ（写真地図）　<a target=\"_blank\" href=\"http://www.gsi.go.jp/bousaichiri/volcano-maps.html\">解説</a>　<a href=\"http://www.gsi.go.jp/bousaichiri/volcano-maps-vbm-data-list.html\" target=\"_blank\">ダウンロード</a></div><div class=\"gsi_layerinfo_kaisetsu\">凡例は火山基本図データ（基図）でご確認ください。</div><div class=\"gsi_layerinfo_copy\">(c)国土地理院</div>",
+  "minzoom": 2,
   "maxzoom": 18,
   "id": "vbmd_pm",
   "title": "火山基本図データ（写真地図）",
   "maxZoom": 18,
-  "html": "<div class=\"gsi_layerinfo_title\">火山基本図データ（写真地図）　<a target=\"_blank\" href=\"https://www.gsi.go.jp/bousaichiri/volcano-maps.html\">解説</a>　<a href=\"https://www.gsi.go.jp/bousaichiri/volcano-maps-vbm-data-list.html\" target=\"_blank\">ダウンロード</a></div><div class=\"gsi_layerinfo_kaisetsu\">凡例は火山基本図データ（基図）でご確認ください。</div><div class=\"gsi_layerinfo_copy\">(c)国土地理院</div>",
+  "html": "<div class=\"gsi_layerinfo_title\">火山基本図データ（写真地図）　<a target=\"_blank\" href=\"http://www.gsi.go.jp/bousaichiri/volcano-maps.html\">解説</a>　<a href=\"http://www.gsi.go.jp/bousaichiri/volcano-maps-vbm-data-list.html\" target=\"_blank\">ダウンロード</a></div><div class=\"gsi_layerinfo_kaisetsu\">凡例は火山基本図データ（基図）でご確認ください。</div><div class=\"gsi_layerinfo_copy\">(c)国土地理院</div>",
   "cocotile": true,
-  "source_url": "https://maps.gsi.go.jp/layers_txt/layers3.txt",
+  "source_url": "https://maps.gsi.go.jp/layers_txt/layers6.txt",
   "path": [
-    "土地の成り立ち・土地利用",
-    "火山基本図"
+    "近年の災害",
+    "火山",
+    "吾妻山",
+    "火山基本図・火山基本図データ"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:15:19Z",
+  "generated_at": "2026-12-01T18:18:39Z",
   "generator": "gsi-layers-to-static-martin",
   "generator_version": "0.1.0",
   "input_root": "https://maps.gsi.go.jp/layers_txt/layers.txt",
@@ -19,8 +19,8 @@
     ".kml"
   ],
   "fetched_files": 187,
-  "layers_seen": 14036,
+  "layers_seen": 14033,
   "tiles_included": 1877,
-  "layers_excluded": 12159,
-  "warnings": 59
+  "layers_excluded": 12156,
+  "warnings": 61
 }
